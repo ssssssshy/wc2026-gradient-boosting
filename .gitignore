@@ -1,0 +1,8 @@
+# Игнорируем тяжелые исходники, если они есть
+data/archive/results.csv
+data/archive/goalscorers.csv
+data/archive/shootouts.csv
+
+# РАЗРЕШАЕМ загрузку модели и готового датасета
+!model/lightgbm_wc2026_model.pkl
+!data/archive/df_modern.csv
